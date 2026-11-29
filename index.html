@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="#0b101a">
 <meta name="color-scheme" content="dark">
 <title>Apply | The Millslagle Method: IFBB Pro Contest Prep Coaching</title>
 <meta name="description" content="Apply to train with Joe Millslagle, IFBB Pro and contest prep coach for every division. A 10-minute application, 3 days of homework, then a call and your plan.">
@@ -135,10 +135,20 @@ nav.bottom .in{display:flex;gap:10px;width:100%;max-width:640px;margin:0 auto}
 @keyframes s{to{transform:rotate(360deg)}}
 @media (min-width:700px){h1{font-size:60px}h2.sec{font-size:44px}main{padding-top:44px}}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;animation-delay:0s!important;transition-duration:.001ms!important}.check svg{stroke-dashoffset:0}}
+
+/* site nav (mockup addition; form below is unchanged) */
+.brand{text-decoration:none;color:inherit}
+.brand b{color:#22c3ee}
+header.top{background:rgba(11,16,26,.88);border-bottom-color:#1c2a44}
+.site-nav{display:flex;gap:4px;max-width:640px;margin:0 auto;padding:8px 0 0}
+.site-nav a{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9aa6b8;text-decoration:none;padding:8px 10px 10px;border-bottom:2px solid transparent}
+.site-nav a[aria-current="page"]{color:#fff;border-bottom-color:#22c3ee}
+.bar{background:#1c2a44}
+.bar i{background:linear-gradient(90deg,#22c3ee,#2b3f9e);box-shadow:0 0 12px rgba(34,195,238,.55)}
 </style>
 </head>
 <body>
-<header class="top"><div class="hrow"><div class="brand">The <b>Millslagle</b> Method</div><div class="stepl" id="stepl">New client intake</div></div><div class="bar"><i id="barfill"></i></div></header>
+<header class="top"><div class="hrow"><a class="brand" href="/">The Millslagle <b>Method</b></a><div class="stepl" id="stepl">New client intake</div></div><nav class="site-nav" aria-label="Site"><a href="/" aria-current="page">Apply</a><a href="/guides/">Guides</a><a href="/groups/">Groups</a></nav><div class="bar"><i id="barfill"></i></div></header>
 <main id="main"><noscript>This form needs JavaScript. Please open it in your phone's browser.</noscript></main>
 <nav class="bottom" id="nav"><div class="in"><button class="btn back hide" id="bBack">Back</button><button class="btn primary" id="bNext">Start</button></div></nav>
 

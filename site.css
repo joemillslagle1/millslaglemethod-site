@@ -182,3 +182,54 @@ nav.bottom .in{display:flex;gap:10px;width:100%;max-width:640px;margin:0 auto}
   object-fit:contain;object-position:top center;background:#070b12;
 }
 .guide-top .page-img-hero .page-label{flex:0 0 auto}
+
+/* Articles tab: slightly tighter nav so four links fit a phone width */
+.site-nav{gap:0}
+.site-nav a{padding:8px 8px 10px;letter-spacing:.10em}
+
+.article-cards a.card{
+  grid-template-columns:96px 1fr;
+  align-items:center;
+}
+.article-cards a.card img,
+.article-cards .card-ph{
+  width:96px;height:96px;object-fit:cover;object-position:center;
+  border-radius:10px;background:var(--s2);display:block;
+}
+.article-cards .card-ph{
+  background:
+    linear-gradient(180deg,rgba(34,195,238,.16),rgba(34,195,238,.04)),
+    var(--s2);
+}
+.article-cards .card-body h2{font-size:17px;margin:0 0 6px}
+@media (min-width:700px){
+  .article-cards a.card{grid-template-columns:112px 1fr}
+  .article-cards a.card img,
+  .article-cards .card-ph{width:112px;height:112px}
+}
+
+.article-page h1{font-size:32px;line-height:1.08}
+.byline{color:var(--mut);font-size:14px;margin:0 0 18px;letter-spacing:.01em}
+.byline time{color:#c4cddb}
+.hero{margin:0 0 22px;background:var(--s1);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.hero img{width:100%;height:auto;display:block;background:#070b12}
+article.story p{color:#c5cedb;margin:0 0 14px;font-size:16.5px;line-height:1.55}
+article.story h2{
+  font-family:var(--sans);font-size:22px;line-height:1.2;font-weight:800;
+  letter-spacing:-.02em;margin:28px 0 10px;color:var(--txt)
+}
+article.story ol,article.story ul{color:#c5cedb;margin:0 0 16px;padding-left:1.25em}
+article.story li{margin:0 0 8px;line-height:1.5}
+article.story li::marker{color:var(--acc)}
+.disclaimer{font-size:14px;color:var(--mut);margin:28px 0 0;line-height:1.5}
+.cta-box{
+  background:var(--s1);border:1px solid var(--line);border-radius:16px;
+  padding:20px 18px 18px;margin:24px 0 8px
+}
+.cta-box h2{margin:0 0 8px;font-size:22px}
+.cta-box p{margin:0 0 16px;color:var(--mut)}
+.cta-box .btn{width:100%;flex:none}
+@media (min-width:700px){
+  .article-page h1{font-size:40px}
+  article.story h2{font-size:24px}
+}

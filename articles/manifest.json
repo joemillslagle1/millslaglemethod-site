@@ -1,0 +1,158 @@
+{
+  "articles": [
+    {
+      "title": "A 5-Minute Mobility Reset for Tight Hips, Shoulders, and Ankles",
+      "slug": "5-minute-mobility-reset",
+      "date": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "summary": "Four easy moves you can do before a workout or while the coffee brews. Stay in a comfortable range.",
+      "description": "A 5-minute mobility reset from IFBB Pro Joe Millslagle for tight hips, shoulders, and ankles, with slow, comfortable ranges of motion.",
+      "image": "/articles/images/5-minute-mobility-reset.png",
+      "image_alt": "Graphic that reads: a 5-minute mobility reset for a Saturday",
+      "body_file": "tools/bodies/5-minute-mobility-reset.html"
+    },
+    {
+      "title": "Leftover Turkey? Turn It Into Easy Meal Prep",
+      "slug": "leftover-turkey-easy-meal-prep",
+      "date": "2026-11-27",
+      "dateModified": "2026-11-27",
+      "summary": "Portion a palm of turkey, add a carb and a vegetable, and cover lunches for a few days.",
+      "description": "How to turn leftover Thanksgiving turkey into a few days of easy high-protein meal prep, from IFBB Pro Joe Millslagle.",
+      "image": "/articles/images/leftover-turkey-easy-meal-prep.png",
+      "image_alt": "Graphic that reads: leftover turkey, turn it into easy meal prep",
+      "body_file": "tools/bodies/leftover-turkey-easy-meal-prep.html"
+    },
+    {
+      "title": "A 20-Minute Bodyweight Workout You Can Do Anywhere",
+      "slug": "20-minute-bodyweight-workout-you-can-do-anywhere",
+      "date": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "summary": "Four rounds of squats, push-ups, lunges, and a plank. Stop a rep or two short of failure.",
+      "description": "A 20-minute bodyweight workout from IFBB Pro Joe Millslagle you can do at home when the gym is closed or you are traveling.",
+      "image": "/articles/images/20-minute-bodyweight-workout-you-can-do-anywhere.png",
+      "image_alt": "Graphic that reads: no gym today, a 20-minute bodyweight workout",
+      "body_file": "tools/bodies/20-minute-bodyweight-workout-you-can-do-anywhere.html"
+    },
+    {
+      "title": "How to Eat at Thanksgiving Without Losing Progress",
+      "slug": "how-to-eat-at-thanksgiving-without-losing-progress",
+      "date": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "summary": "One meal will not undo your progress. Eat a normal breakfast, build the plate, walk, and get back to Friday.",
+      "description": "A simple Thanksgiving game plan from IFBB Pro Joe Millslagle: protein first, a walk after the meal, and a normal Friday.",
+      "image": "/articles/images/how-to-eat-at-thanksgiving-without-losing-progress.png",
+      "image_alt": "Graphic that reads: Thanksgiving game plan, 4 simple habits for the big meal",
+      "body_file": "tools/bodies/how-to-eat-at-thanksgiving-without-losing-progress.html"
+    },
+    {
+      "title": "How to Warm Up in 5 Minutes Before You Lift",
+      "slug": "how-to-warm-up-in-5-minutes",
+      "date": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "summary": "Easy cardio, joint moves, a bodyweight rehearsal, and a few light ramp-up sets.",
+      "description": "A simple 5-minute lifting warm-up from IFBB Pro Joe Millslagle: easy cardio, joint moves, a bodyweight rehearsal, and light ramp-up sets.",
+      "image": "/articles/images/how-to-warm-up-in-5-minutes.png",
+      "image_alt": "Graphic that reads: warm up in 5 minutes",
+      "body_file": "tools/bodies/how-to-warm-up-in-5-minutes.html"
+    },
+    {
+      "title": "Hydration in the Florida Heat: 4 Simple Habits",
+      "slug": "hydration-in-the-florida-heat",
+      "date": "2026-11-23",
+      "dateModified": "2026-11-23",
+      "summary": "Start with water, bring a bottle, check your color, and replace what you sweat out with food.",
+      "description": "Four simple hydration habits for training in the Florida heat, from IFBB Pro Joe Millslagle.",
+      "image": "/articles/images/hydration-in-the-florida-heat.png",
+      "image_alt": "Graphic that reads: hydration in the Florida heat, 4 simple habits",
+      "body_file": "tools/bodies/hydration-in-the-florida-heat.html"
+    },
+    {
+      "title": "5 Unwritten Gym Rules Every Lifter Should Know",
+      "slug": "5-unwritten-gym-rules-every-lifter-should-know",
+      "date": "2026-11-21",
+      "dateModified": "2026-11-21",
+      "summary": "Re-rack, wipe down, share the rack, get off the phone, and ask before you coach.",
+      "description": "Five unwritten gym etiquette rules from IFBB Pro Joe Millslagle that keep the weight room better for everyone.",
+      "image": "/articles/images/5-unwritten-gym-rules-every-lifter-should-know.png",
+      "image_alt": "Graphic that reads: 5 unwritten gym rules every lifter should know",
+      "body_file": "tools/bodies/5-unwritten-gym-rules-every-lifter-should-know.html"
+    },
+    {
+      "title": "Rest Days Are Part of the Plan",
+      "slug": "rest-days-are-part-of-the-plan",
+      "date": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "summary": "Muscle is built in recovery. Walk, eat your normal meals, and sleep.",
+      "description": "Why rest days belong in your training plan, and what a useful day off looks like, from IFBB Pro Joe Millslagle.",
+      "image": "/articles/images/rest-days-are-part-of-the-plan.png",
+      "image_alt": "Graphic that reads: rest days are part of the plan",
+      "body_file": "tools/bodies/rest-days-are-part-of-the-plan.html"
+    },
+    {
+      "title": "Thinking About Your First Bodybuilding Show? Start Here",
+      "slug": "thinking-about-your-first-bodybuilding-show",
+      "date": "2026-11-19",
+      "dateModified": "2026-11-19",
+      "summary": "Pick a show with enough time, learn the poses early, and treat the months before it as the real work.",
+      "description": "A first-show starting point from IFBB Pro Joe Millslagle: give yourself 16 to 20 weeks, practice poses daily, and keep lifting.",
+      "image": "/articles/images/thinking-about-your-first-bodybuilding-show.png",
+      "image_alt": "Graphic that reads: thinking about your first bodybuilding show",
+      "body_file": "tools/bodies/thinking-about-your-first-bodybuilding-show.html"
+    },
+    {
+      "title": "Can Crunches Burn Belly Fat? The Spot Reduction Myth",
+      "slug": "can-crunches-burn-belly-fat-spot-reduction-myth",
+      "date": "2026-11-18",
+      "dateModified": "2026-11-18",
+      "summary": "Crunches build your abs. Fat comes off from the habits you keep for weeks, not one exercise.",
+      "description": "Why you cannot spot-reduce belly fat with crunches, and what IFBB Pro Joe Millslagle recommends instead: lifting, protein, walking, and sleep.",
+      "image": "/articles/images/can-crunches-burn-belly-fat-spot-reduction-myth.png",
+      "image_alt": "Graphic that reads: myth vs fact, can crunches burn belly fat",
+      "body_file": "tools/bodies/can-crunches-burn-belly-fat-spot-reduction-myth.html"
+    },
+    {
+      "title": "Meal Prep Made Simple: The 3-2-2 Method",
+      "slug": "meal-prep-made-simple-the-3-2-2-method",
+      "date": "2026-11-17",
+      "dateModified": "2026-11-17",
+      "summary": "Cook 3 proteins, 2 carbs, and 2 vegetables, then mix and match for a few days.",
+      "description": "The 3-2-2 meal prep method from IFBB Pro Joe Millslagle: cook three proteins, two carbs, and two vegetables, twice a week.",
+      "image": "/articles/images/meal-prep-made-simple-the-3-2-2-method.png",
+      "image_alt": "Graphic that reads: meal prep made simple, the 3-2-2 method",
+      "body_file": "tools/bodies/meal-prep-made-simple-the-3-2-2-method.html"
+    },
+    {
+      "title": "Progressive Overload: The Simple Way to Keep Getting Stronger",
+      "slug": "progressive-overload-the-simple-way",
+      "date": "2026-11-16",
+      "dateModified": "2026-11-16",
+      "summary": "Add a rep, then a little weight, and write it down so next week has a number to beat.",
+      "description": "A simple progressive overload plan from IFBB Pro Joe Millslagle: add reps before weight, leave a few reps in the tank, and keep a training log.",
+      "image": "/articles/images/progressive-overload-the-simple-way.png",
+      "image_alt": "Graphic that reads: progressive overload, the simple way",
+      "body_file": "tools/bodies/progressive-overload-the-simple-way.html"
+    },
+    {
+      "title": "Why Your Gains Happen While You Sleep",
+      "slug": "why-your-gains-happen-while-you-sleep",
+      "date": "2026-11-14",
+      "dateModified": "2026-11-14",
+      "summary": "About 7 to 8 hours, a steady bedtime, and a short wind-down before the phone stays down.",
+      "description": "Why sleep matters for training, and four simple habits from IFBB Pro Joe Millslagle to get more of it.",
+      "image": null,
+      "image_alt": "Why Your Gains Happen While You Sleep",
+      "body_file": "tools/bodies/why-your-gains-happen-while-you-sleep.html"
+    },
+    {
+      "title": "How Much Protein Do You Actually Need?",
+      "slug": "how-much-protein-do-you-actually-need",
+      "date": "2026-11-13",
+      "dateModified": "2026-11-13",
+      "summary": "A simple starting point, a protein-first plate, and a two-day prep habit.",
+      "description": "A simple protein starting point from IFBB Pro Joe Millslagle: build every meal around a palm of protein and spread it through the day.",
+      "image": null,
+      "image_alt": "How Much Protein Do You Actually Need?",
+      "body_file": "tools/bodies/how-much-protein-do-you-actually-need.html"
+    }
+  ]
+}

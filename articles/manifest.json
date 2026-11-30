@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Bank Your Steps in the Morning",
+      "slug": "morning-steps-walk-early",
+      "date": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summary": "A simple case for getting a walk in early, with a realistic step target and easy ways to fit it in.",
+      "description": "Why morning steps are easy to keep, a realistic daily target of about 8,000 steps, and simple ways to get a walk in early.",
+      "image": "/articles/images/morning-steps-walk-early.png",
+      "image_alt": "Bank Your Steps in the Morning",
+      "body_file": "tools/bodies/morning-steps-walk-early.html"
+    },
+    {
       "title": "A 5-Minute Mobility Reset for Tight Hips, Shoulders, and Ankles",
       "slug": "5-minute-mobility-reset",
       "date": "2026-11-28",

@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Build Your Holiday Plate With Your Hand",
+      "slug": "build-your-holiday-plate-with-your-hand",
+      "date": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summary": "Palm of protein first, then veggies, then your favorites. A no-scale way to build a holiday plate.",
+      "description": "A simple hand-portion method for holiday meals: palm of protein first, then veggies, then your favorites, with no food scale needed.",
+      "image": "/articles/images/build-your-holiday-plate-with-your-hand.png",
+      "image_alt": "Graphic that reads: build your plate around protein, 1 palm of protein to start",
+      "body_file": "tools/bodies/build-your-holiday-plate-with-your-hand.html"
+    },
+    {
       "title": "Bank Your Steps in the Morning",
       "slug": "morning-steps-walk-early",
       "date": "2026-11-30",

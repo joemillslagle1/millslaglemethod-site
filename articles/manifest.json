@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Put Your Three Training Days on the Calendar",
+      "slug": "put-your-three-training-days-on-the-calendar",
+      "date": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summary": "Pick three training days, give each a time, and put them in your phone like appointments.",
+      "description": "Why scheduling three training days beats good intentions, how to pick them, and what to do when a day falls through, from IFBB Pro Joe Millslagle.",
+      "image": "/articles/images/put-your-three-training-days-on-the-calendar.png",
+      "image_alt": "Graphic that reads: put your three training days on the calendar",
+      "body_file": "tools/bodies/put-your-three-training-days-on-the-calendar.html"
+    },
+    {
       "title": "Build Your Holiday Plate With Your Hand",
       "slug": "build-your-holiday-plate-with-your-hand",
       "date": "2026-12-01",

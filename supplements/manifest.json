@@ -1,0 +1,80 @@
+{
+  "published": "2026-12-02",
+  "products": [
+    {
+      "slug": "vitamin-d3-k2",
+      "name": "Vitamin D3-K2",
+      "show_date": "2026-12-01"
+    },
+    {
+      "slug": "omega-3",
+      "name": "Omega 3",
+      "show_date": "2026-12-03"
+    },
+    {
+      "slug": "coq10",
+      "name": "CoQ10",
+      "show_date": "2026-12-05"
+    },
+    {
+      "slug": "joints",
+      "name": "Joints",
+      "show_date": "2026-12-07"
+    },
+    {
+      "slug": "greens-and-reds",
+      "name": "Greens & Reds",
+      "show_date": "2026-12-09"
+    },
+    {
+      "slug": "stress",
+      "name": "Stress",
+      "show_date": "2026-12-11"
+    },
+    {
+      "slug": "liver",
+      "name": "Liver",
+      "show_date": "2026-12-13"
+    },
+    {
+      "slug": "heart",
+      "name": "Heart",
+      "show_date": "2026-12-15"
+    },
+    {
+      "slug": "renal",
+      "name": "Renal",
+      "show_date": "2026-12-17"
+    },
+    {
+      "slug": "tudca",
+      "name": "TUDCA",
+      "show_date": "2026-12-19"
+    },
+    {
+      "slug": "cla",
+      "name": "CLA",
+      "show_date": "2026-12-21"
+    },
+    {
+      "slug": "glutamine-fermented",
+      "name": "Glutamine Fermented",
+      "show_date": "2026-12-23"
+    },
+    {
+      "slug": "beta-alanine",
+      "name": "Beta-Alanine",
+      "show_date": "2026-12-27"
+    },
+    {
+      "slug": "l-citrulline",
+      "name": "L-Citrulline",
+      "show_date": "2026-12-29"
+    },
+    {
+      "slug": "creamy-rice-cereal",
+      "name": "Creamy Rice Cereal",
+      "show_date": "2026-12-31"
+    }
+  ]
+}

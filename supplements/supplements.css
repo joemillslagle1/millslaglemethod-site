@@ -1,0 +1,33 @@
+/* Sponsored supplements section. Loaded only on /supplements/ pages, after /site.css. */
+.supp-page h1{font-size:32px;line-height:1.08}
+.disclosure{
+  background:rgba(34,195,238,.08);border:1px solid var(--acc);border-radius:14px;
+  padding:12px 14px;margin:0 0 20px;color:#e6edf7;font-size:15px;line-height:1.45
+}
+.disclosure strong{color:var(--acc)}
+.supp-hero{
+  margin:0 0 14px;background:#eef1f5;border-radius:16px;overflow:hidden;
+  border:1px solid var(--line)
+}
+.supp-hero img{width:100%;height:auto;display:block;max-width:560px;margin:0 auto}
+.supp-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.supp-btns{display:flex;flex-direction:column;gap:10px;margin:0 0 6px}
+.supp-btns .btn{flex:none;width:100%}
+.code-note{color:var(--mut);font-size:14px;margin:8px 0 22px}
+.code-note b{color:var(--txt);letter-spacing:.06em}
+.supp-page article.story ul.label-list{list-style:none;padding:0;margin:0 0 16px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--s1)}
+.supp-page article.story ul.label-list li{margin:0;padding:11px 14px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.4;color:#d5dce8}
+.supp-page article.story ul.label-list li:first-child{border-top:0}
+.fda{font-size:13.5px;color:var(--mut);margin:22px 0 0;line-height:1.5}
+.more-supp{margin:26px 0 8px;border-top:1px solid var(--line);padding-top:16px}
+.more-supp h2{margin:0 0 10px!important;font-size:18px!important}
+.more-supp a{display:block;padding:10px 0;color:var(--acc2);text-decoration:none;font-weight:700;border-bottom:1px solid var(--line)}
+.supp-index-cards a.card{grid-template-columns:96px 1fr;align-items:center}
+.supp-index-cards a.card img{width:96px;height:96px;object-fit:cover;object-position:center;border-radius:10px;background:#eef1f5}
+.supp-index-cards .card-body h2{font-size:17px;margin:0 0 6px}
+@media (min-width:700px){
+  .supp-page h1{font-size:40px}
+  .supp-index-cards a.card{grid-template-columns:112px 1fr}
+  .supp-index-cards a.card img{width:112px;height:112px}
+  .supp-btns{flex-direction:row}
+}

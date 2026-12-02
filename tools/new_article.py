@@ -54,6 +54,7 @@ NAV_HREFS = {"Apply": "/", "Guides": "/guides/", "Articles": "/articles/", "Grou
 STATIC_SITEMAP = [
     ("/", "1.0", "weekly"),
     ("/guides/", "0.8", "weekly"),
+    ("/guides/simple-strength-starter/", "0.7", "weekly"),
     ("/guides/8-week-holiday-game-plan/", "0.7", "weekly"),
     ("/guides/8-week-cut-meal-plan/", "0.7", "weekly"),
     ("/articles/", "0.8", "daily"),
@@ -309,6 +310,21 @@ def write_sitemap(root: Path, articles: list[dict], origin: str) -> None:
                     "  </url>",
                 ]
             inserted = True
+    # Sponsored supplements section (built by tools/build_supplements.py)
+    supp = root / "supplements" / "manifest.json"
+    if supp.exists():
+        sm = json.loads(supp.read_text())
+        entries = [("/supplements/", "weekly", "0.6")] + [
+            (f"/supplements/{x['slug']}/", "monthly", "0.5") for x in sm.get("products", [])]
+        for path, freq, prio in entries:
+            out += [
+                "  <url>",
+                f"    <loc>{origin}{path}</loc>",
+                f"    <lastmod>{sm.get('published', today)}</lastmod>",
+                f"    <changefreq>{freq}</changefreq>",
+                f"    <priority>{prio}</priority>",
+                "  </url>",
+            ]
     out.append("</urlset>")
     out.append("")
     (root / "sitemap.xml").write_text("\n".join(out))

@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "What a Good Week Looks Like When You Are Losing Fat",
+      "slug": "what-a-good-week-looks-like",
+      "date": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "summary": "A good week does not have to be perfect. Check your habits, not one weigh-in, and keep a steady pace.",
+      "description": "A good week does not have to be a perfect week. Look at your steps, protein, training, and sleep instead of one number on the scale, and aim for a steady pace of about 0.5 to 1 percent of bodyweight a week.",
+      "image": "/articles/images/what-a-good-week-looks-like.png",
+      "image_alt": "Graphic that reads: what a good week looks like, lose a little, hold steady, keep going",
+      "body_file": "tools/bodies/what-a-good-week-looks-like.html"
+    },
+    {
       "title": "Put Your Three Training Days on the Calendar",
       "slug": "put-your-three-training-days-on-the-calendar",
       "date": "2026-12-02",

@@ -143,6 +143,10 @@ header.top{background:rgba(11,16,26,.88);border-bottom-color:#1c2a44}
 .site-nav{display:flex;gap:0;max-width:640px;margin:0 auto;padding:8px 0 0}
 .site-nav a{font-size:11px;font-weight:700;letter-spacing:.10em;text-transform:uppercase;color:#9aa6b8;text-decoration:none;padding:8px 8px 10px;border-bottom:2px solid transparent}
 .site-nav a[aria-current="page"]{color:#fff;border-bottom-color:#22c3ee}
+.site-foot{max-width:640px;margin:4px auto 0;padding:18px max(18px,env(safe-area-inset-right)) 8px max(18px,env(safe-area-inset-left));text-align:center}
+.site-foot a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9aa6b8;text-decoration:none}
+.site-foot a:hover,.site-foot a:focus-visible{color:#fff}
+.site-foot a:focus-visible{outline:2px solid #22c3ee;outline-offset:3px}
 .bar{background:#1c2a44}
 .bar i{background:linear-gradient(90deg,#22c3ee,#2b3f9e);box-shadow:0 0 12px rgba(34,195,238,.55)}
 </style>
@@ -150,6 +154,7 @@ header.top{background:rgba(11,16,26,.88);border-bottom-color:#1c2a44}
 <body>
 <header class="top"><div class="hrow"><a class="brand" href="/">The Millslagle <b>Method</b></a><div class="stepl" id="stepl">New client intake</div></div><nav class="site-nav" aria-label="Site"><a href="/" aria-current="page">Apply</a><a href="/guides/">Guides</a><a href="/articles/">Articles</a><a href="/groups/">Groups</a></nav><div class="bar"><i id="barfill"></i></div></header>
 <main id="main"><noscript>This form needs JavaScript. Please open it in your phone's browser.</noscript></main>
+<footer class="site-foot"><a href="/supplements/">Supplements</a></footer>
 <nav class="bottom" id="nav"><div class="in"><button class="btn back hide" id="bBack">Back</button><button class="btn primary" id="bNext">Start</button></div></nav>
 
 <script>

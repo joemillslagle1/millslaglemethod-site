@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Your First Friday Check-In of the Holiday Plan",
+      "slug": "first-friday-check-in",
+      "date": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "summary": "Week 1 is almost done. Look back at your steps, protein, training, and sleep, pick one win, and write it down.",
+      "description": "A Friday check-in for week 1 of the holiday plan: look back at your steps, protein-based meals, training days, and sleep. One win is enough, holding steady through the parties counts, and writing it down gives next week a starting point.",
+      "image": "/articles/images/first-friday-check-in.png",
+      "image_alt": "Graphic that reads: Friday check-in, steps walked, protein first, workouts done, small wins count",
+      "body_file": "tools/bodies/first-friday-check-in.html"
+    },
+    {
       "title": "What a Good Week Looks Like When You Are Losing Fat",
       "slug": "what-a-good-week-looks-like",
       "date": "2026-12-03",

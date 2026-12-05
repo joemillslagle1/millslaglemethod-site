@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "How Much Weight Do You Actually Gain Between Thanksgiving and New Year's?",
+      "slug": "how-much-weight-do-you-gain-over-the-holidays",
+      "date": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "summary": "Studies that weighed people before and after the holidays found the average gain is closer to about a pound, and that pound is often kept.",
+      "description": "How much weight do you actually gain between Thanksgiving and New Year's? Research that weighed people before and after the holidays found the average gain is closer to about a pound, and that pound is often kept. Here's why the morning-after scale jump is mostly water, and simple ways to hold steady.",
+      "image": "/articles/images/how-much-weight-do-you-gain-over-the-holidays.png",
+      "image_alt": "Graphic that reads: holiday weight gain how much really, the myth 5 pounds, the average about 1 pound",
+      "body_file": "tools/bodies/how-much-weight-do-you-gain-over-the-holidays.html"
+    },
+    {
       "title": "Your First Friday Check-In of the Holiday Plan",
       "slug": "first-friday-check-in",
       "date": "2026-12-04",

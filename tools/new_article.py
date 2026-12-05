@@ -50,6 +50,11 @@ CTA_BODY = (
 
 NAV_PAGES = ("Apply", "Guides", "Articles", "Groups")
 NAV_HREFS = {"Apply": "/", "Guides": "/guides/", "Articles": "/articles/", "Groups": "/groups/"}
+# Last item in the menu. External, so it is not a current-page candidate.
+HORMONE_HEALTH_HREF = "https://thehormonehealthnetwork.com/"
+HORMONE_HEALTH_LINK = (
+    f'<a href="{HORMONE_HEALTH_HREF}" target="_blank" rel="noopener">Hormone Health</a>'
+)
 
 STATIC_SITEMAP = [
     ("/", "1.0", "weekly"),
@@ -110,6 +115,7 @@ def nav_html(current: str) -> str:
         href = NAV_HREFS[name]
         cur = ' aria-current="page"' if name == current else ""
         links.append(f'<a href="{href}"{cur}>{name}</a>')
+    links.append(HORMONE_HEALTH_LINK)
     return (
         '  <nav class="site-nav" aria-label="Site">\n    '
         + "\n    ".join(links)

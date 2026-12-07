@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Is It Better to Work Out in the Morning or at Night?",
+      "slug": "is-it-better-to-work-out-in-the-morning-or-at-night",
+      "date": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "summary": "The best time to train is the one you can repeat every week. Studies comparing morning and evening strength training find similar gains in muscle and strength.",
+      "description": "Is it better to work out in the morning or at night? The best time is the one you can repeat. Studies comparing morning and evening strength training find similar gains in muscle and strength. Here is how to make a morning or evening slot work, including a longer warm-up early in the day and a wind-down before bed.",
+      "image": "/articles/images/is-it-better-to-work-out-in-the-morning-or-at-night.png",
+      "image_alt": "Is it better to work out in the morning or at night?",
+      "body_file": "tools/bodies/is-it-better-to-work-out-in-the-morning-or-at-night.html"
+    },
+    {
       "title": "How Much Weight Do You Actually Gain Between Thanksgiving and New Year's?",
       "slug": "how-much-weight-do-you-gain-over-the-holidays",
       "date": "2026-12-05",

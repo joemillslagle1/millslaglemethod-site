@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "What Is the Best Workout Split If You Only Train a Few Days a Week?",
+      "slug": "what-is-the-best-workout-split",
+      "date": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "summary": "The best workout split is the one you will actually show up for. Full body, upper/lower and push-pull-legs can all build strength and muscle. Pick by how many days you train and hit each muscle about twice a week.",
+      "description": "What is the best workout split if you only train a few days a week? The one you will actually show up for. A simple way to pick between full body, upper/lower and push-pull-legs by days per week, plus what research on training frequency says matters more than the split.",
+      "image": "/articles/images/what-is-the-best-workout-split.png",
+      "image_alt": "Graphic that reads: which split is best? 2-3 days full body, 4 days upper/lower, 5-6 days push/pull/legs",
+      "body_file": "tools/bodies/what-is-the-best-workout-split.html"
+    },
+    {
       "title": "Is It Better to Work Out in the Morning or at Night?",
       "slug": "is-it-better-to-work-out-in-the-morning-or-at-night",
       "date": "2026-12-07",

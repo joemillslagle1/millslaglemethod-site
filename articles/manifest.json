@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Is Incline Walking or the StairMaster Better Than 10,000 Steps?",
+      "slug": "is-incline-walking-better-than-10000-steps",
+      "date": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "summary": "When time is tight, a shorter uphill session can give you a similar workout to a long flat walk. Regular walking still counts, so you do not have to pick just one.",
+      "description": "Is incline walking or the StairMaster a better workout than 10,000 steps? A shorter uphill session can give you a similar workout to a long flat walk, and regular steps still count. How to use each, why hands off the rails matters, and what research on incline walking and daily steps shows.",
+      "image": "/articles/images/is-incline-walking-better-than-10000-steps.png",
+      "image_alt": "Graphic that reads: short on time? incline walk or 10,000 steps? 20-30 min incline or stairs, longer flat walk, both count",
+      "body_file": "tools/bodies/is-incline-walking-better-than-10000-steps.html"
+    },
+    {
       "title": "What Is the Best Workout Split If You Only Train a Few Days a Week?",
       "slug": "what-is-the-best-workout-split",
       "date": "2026-12-08",

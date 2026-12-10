@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Should You Start Working Out Now or Wait Until New Year's?",
+      "slug": "should-i-start-working-out-now-or-wait-until-new-year",
+      "date": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "summary": "Start now, but start small. A few simple habits now mean January is a continuation, not a restart.",
+      "description": "Should you start working out now or wait until New Year's? Start now, but start small: 2 to 3 short full-body workouts, a daily walk, protein at each meal, and your workout days on the calendar. Why a small start beats waiting for a perfect January plan.",
+      "image": "/articles/images/should-i-start-working-out-now-or-wait-until-new-year.png",
+      "image_alt": "Graphic that reads: New Year plan? Start now or wait for January? 2-3 workouts, daily walk, protein each meal. Start small this week.",
+      "body_file": "tools/bodies/should-i-start-working-out-now-or-wait-until-new-year.html"
+    },
+    {
       "title": "Is Incline Walking or the StairMaster Better Than 10,000 Steps?",
       "slug": "is-incline-walking-better-than-10000-steps",
       "date": "2026-12-09",

@@ -59,6 +59,7 @@ HORMONE_HEALTH_LINK = (
 STATIC_SITEMAP = [
     ("/", "1.0", "weekly"),
     ("/guides/", "0.8", "weekly"),
+    ("/guides/train-anywhere/", "0.7", "weekly"),
     ("/guides/simple-strength-starter/", "0.7", "weekly"),
     ("/guides/8-week-holiday-game-plan/", "0.7", "weekly"),
     ("/guides/8-week-cut-meal-plan/", "0.7", "weekly"),

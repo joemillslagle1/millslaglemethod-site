@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "How Do I Get My First Pull-Up?",
+      "slug": "how-do-i-get-my-first-pull-up",
+      "date": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "summary": "Build up to your first pull-up in steps: dead hangs, rows, lat pulldowns, assisted pull-ups and slow negatives, practiced 2 to 3 times a week.",
+      "description": "How do I get my first pull-up? Build up to it in steps. A simple ladder of dead hangs, rows, lat pulldowns, assisted pull-ups and slow negatives, practiced 2 to 3 times a week with clean reps and a rep or two left in the tank.",
+      "image": "/articles/images/how-do-i-get-my-first-pull-up.png",
+      "image_alt": "Graphic that reads: your first pull-up. 4 slow negatives, 3 assisted pull-ups, 2 rows and pulldowns, 1 dead hangs. Build it one step at a time.",
+      "body_file": "tools/bodies/how-do-i-get-my-first-pull-up.html"
+    },
+    {
       "title": "Should You Start Working Out Now or Wait Until New Year's?",
       "slug": "should-i-start-working-out-now-or-wait-until-new-year",
       "date": "2026-12-10",

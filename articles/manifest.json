@@ -23,17 +23,6 @@
       "body_file": "tools/bodies/how-do-i-get-my-first-pull-up.html"
     },
     {
-      "title": "Should You Start Working Out Now or Wait Until New Year's?",
-      "slug": "should-i-start-working-out-now-or-wait-until-new-year",
-      "date": "2026-12-10",
-      "dateModified": "2026-12-10",
-      "summary": "Start now, but start small. A few simple habits now mean January is a continuation, not a restart.",
-      "description": "Should you start working out now or wait until New Year's? Start now, but start small: 2 to 3 short full-body workouts, a daily walk, protein at each meal, and your workout days on the calendar. Why a small start beats waiting for a perfect January plan.",
-      "image": "/articles/images/should-i-start-working-out-now-or-wait-until-new-year.png",
-      "image_alt": "Graphic that reads: New Year plan? Start now or wait for January? 2-3 workouts, daily walk, protein each meal. Start small this week.",
-      "body_file": "tools/bodies/should-i-start-working-out-now-or-wait-until-new-year.html"
-    },
-    {
       "title": "Is Incline Walking or the StairMaster Better Than 10,000 Steps?",
       "slug": "is-incline-walking-better-than-10000-steps",
       "date": "2026-12-09",
@@ -78,17 +67,6 @@
       "body_file": "tools/bodies/how-much-weight-do-you-gain-over-the-holidays.html"
     },
     {
-      "title": "Your First Friday Check-In of the Holiday Plan",
-      "slug": "first-friday-check-in",
-      "date": "2026-12-04",
-      "dateModified": "2026-12-04",
-      "summary": "Week 1 is almost done. Look back at your steps, protein, training, and sleep, pick one win, and write it down.",
-      "description": "A Friday check-in for week 1 of the holiday plan: look back at your steps, protein-based meals, training days, and sleep. One win is enough, holding steady through the parties counts, and writing it down gives next week a starting point.",
-      "image": "/articles/images/first-friday-check-in.png",
-      "image_alt": "Graphic that reads: Friday check-in, steps walked, protein first, workouts done, small wins count",
-      "body_file": "tools/bodies/first-friday-check-in.html"
-    },
-    {
       "title": "What a Good Week Looks Like When You Are Losing Fat",
       "slug": "what-a-good-week-looks-like",
       "date": "2026-12-03",
@@ -98,39 +76,6 @@
       "image": "/articles/images/what-a-good-week-looks-like.png",
       "image_alt": "Graphic that reads: what a good week looks like, lose a little, hold steady, keep going",
       "body_file": "tools/bodies/what-a-good-week-looks-like.html"
-    },
-    {
-      "title": "Put Your Three Training Days on the Calendar",
-      "slug": "put-your-three-training-days-on-the-calendar",
-      "date": "2026-12-02",
-      "dateModified": "2026-12-02",
-      "summary": "Pick three training days, give each a time, and put them in your phone like appointments.",
-      "description": "Why scheduling three training days beats good intentions, how to pick them, and what to do when a day falls through, from IFBB Pro Joe Millslagle.",
-      "image": "/articles/images/put-your-three-training-days-on-the-calendar.png",
-      "image_alt": "Graphic that reads: put your three training days on the calendar",
-      "body_file": "tools/bodies/put-your-three-training-days-on-the-calendar.html"
-    },
-    {
-      "title": "Build Your Holiday Plate With Your Hand",
-      "slug": "build-your-holiday-plate-with-your-hand",
-      "date": "2026-12-01",
-      "dateModified": "2026-12-01",
-      "summary": "Palm of protein first, then veggies, then your favorites. A no-scale way to build a holiday plate.",
-      "description": "A simple hand-portion method for holiday meals: palm of protein first, then veggies, then your favorites, with no food scale needed.",
-      "image": "/articles/images/build-your-holiday-plate-with-your-hand.png",
-      "image_alt": "Graphic that reads: build your plate around protein, 1 palm of protein to start",
-      "body_file": "tools/bodies/build-your-holiday-plate-with-your-hand.html"
-    },
-    {
-      "title": "Bank Your Steps in the Morning",
-      "slug": "morning-steps-walk-early",
-      "date": "2026-11-30",
-      "dateModified": "2026-11-30",
-      "summary": "A simple case for getting a walk in early, with a realistic step target and easy ways to fit it in.",
-      "description": "Why morning steps are easy to keep, a realistic daily target of about 8,000 steps, and simple ways to get a walk in early.",
-      "image": "/articles/images/morning-steps-walk-early.png",
-      "image_alt": "Bank Your Steps in the Morning",
-      "body_file": "tools/bodies/morning-steps-walk-early.html"
     },
     {
       "title": "A 5-Minute Mobility Reset for Tight Hips, Shoulders, and Ankles",
@@ -166,12 +111,12 @@
       "body_file": "tools/bodies/20-minute-bodyweight-workout-you-can-do-anywhere.html"
     },
     {
-      "title": "How to Eat at Thanksgiving Without Losing Progress",
+      "title": "How to Eat at a Holiday Meal Without Losing Progress",
       "slug": "how-to-eat-at-thanksgiving-without-losing-progress",
       "date": "2026-11-25",
-      "dateModified": "2026-11-25",
-      "summary": "One meal will not undo your progress. Eat a normal breakfast, build the plate, walk, and get back to Friday.",
-      "description": "A simple Thanksgiving game plan from IFBB Pro Joe Millslagle: protein first, a walk after the meal, and a normal Friday.",
+      "dateModified": "2026-12-12",
+      "summary": "One holiday meal will not undo your progress. Protein first, a walk after, and a normal next morning.",
+      "description": "How to eat at Thanksgiving, Christmas, or any party without losing progress: protein first, a palm as your guide, a walk after the meal, and a normal next morning.",
       "image": "/articles/images/how-to-eat-at-thanksgiving-without-losing-progress.png",
       "image_alt": "Graphic that reads: Thanksgiving game plan, 4 simple habits for the big meal",
       "body_file": "tools/bodies/how-to-eat-at-thanksgiving-without-losing-progress.html"

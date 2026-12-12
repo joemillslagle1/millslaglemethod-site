@@ -36,6 +36,7 @@ SUPP_NAV = ('  <nav class="site-nav" aria-label="Site">\n'
             '    <a href="/">Home</a>\n'
             '    <a href="/supplements/" aria-current="page">Supplements</a>\n'
             f'    {na.COACHING_LINK}\n'
+            f'    {na.HORMONE_HEALTH_LINK}\n'
             '  </nav>')
 EXTRA_CSS = '<link rel="stylesheet" href="/supplements/supplements.css">\n'
 E_ = html.escape

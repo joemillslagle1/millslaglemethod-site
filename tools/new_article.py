@@ -50,6 +50,11 @@ CTA_BODY = (
 
 NAV_PAGES = ("Apply", "Contest Prep", "Guides", "Articles", "Groups")
 NAV_HREFS = {"Apply": "/", "Contest Prep": "/contest-prep-coaching/", "Guides": "/guides/", "Articles": "/articles/", "Groups": "/groups/"}
+# External resource, kept beside Contest Prep. Not a current-page candidate.
+HORMONE_HEALTH_HREF = "https://thehormonehealthnetwork.com/"
+HORMONE_HEALTH_LINK = (
+    f'<a href="{HORMONE_HEALTH_HREF}" target="_blank" rel="noopener">Hormone Health</a>'
+)
 # Person and Organization ids shared by every page's schema
 PERSON_ID = "https://millslaglemethod.com/#joe"
 ORG_ID = "https://millslaglemethod.com/#org"
@@ -116,6 +121,8 @@ def nav_html(current: str) -> str:
         href = NAV_HREFS[name]
         cur = ' aria-current="page"' if name == current else ""
         links.append(f'<a href="{href}"{cur}>{name}</a>')
+        if name == "Contest Prep":
+            links.append(HORMONE_HEALTH_LINK)
     return (
         '  <nav class="site-nav" aria-label="Site">\n    '
         + "\n    ".join(links)

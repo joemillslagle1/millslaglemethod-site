@@ -183,8 +183,8 @@ nav.bottom .in{display:flex;gap:10px;width:100%;max-width:640px;margin:0 auto}
 }
 .guide-top .page-img-hero .page-label{flex:0 0 auto}
 
-/* Tighter nav so five links stay on one line on a phone */
-.site-nav{gap:0}
+/* Tighter nav so six links, including Hormone Health, stay readable on a phone */
+.site-nav{gap:0;flex-wrap:wrap}
 .site-nav a{padding:8px 8px 10px;letter-spacing:.10em;white-space:nowrap}
 @media (max-width:480px){
   .site-nav a{padding:8px 4px 10px;letter-spacing:0}

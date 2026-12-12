@@ -46,6 +46,7 @@
     "https://www.instagram.com/joe.millslagle/"
    ],
    "award": "Won his IFBB pro card at the 2026 Universe",
+   "image": "https://millslaglemethod.com/images/joe-pro-card.jpg",
    "worksFor": {
     "@id": "https://millslaglemethod.com/#org"
    }
@@ -196,10 +197,36 @@ header.top{background:rgba(11,16,26,.88);border-bottom-color:#1c2a44}
 .home-about a{color:#22c3ee}
 .home-about ul,.home-about ol{padding-left:22px;margin:8px 0}
 .home-about li{margin:6px 0}
+.home-hero{max-width:720px;margin:0 auto;padding:16px max(18px,env(safe-area-inset-right)) 6px max(18px,env(safe-area-inset-left));display:flex;flex-direction:column;align-items:center;gap:14px;background:#070b12}
+.home-hero picture{display:block;width:min(260px,72vw);background:#070b12}
+.home-hero img{width:100%;height:auto;display:block;border-radius:16px;background:#070b12}
+.home-hero-copy{text-align:center;color:#d9d7d3}
+.home-hero-copy .eyebrow{justify-content:center;margin:0 0 8px}
+.home-hero-copy h2{font-family:var(--disp);font-size:30px;line-height:1.02;text-transform:uppercase;margin:0 0 8px;color:#fff}
+.home-hero-copy p{margin:0;font-size:16px}
+.home-hero-copy a{color:#22c3ee}
+@media (min-width:700px){
+ .home-hero{flex-direction:row;align-items:center;gap:28px;padding-top:22px}
+ .home-hero picture{width:240px;flex:0 0 240px}
+ .home-hero-copy{text-align:left}
+ .home-hero-copy .eyebrow{justify-content:flex-start}
+ .home-hero-copy h2{font-size:34px}
+}
 </style>
 </head>
 <body>
 <header class="top"><div class="hrow"><a class="brand" href="/">The Millslagle <b>Method</b></a><div class="stepl" id="stepl">New client intake</div></div><nav class="site-nav" aria-label="Site"><a href="/" aria-current="page">Apply</a><a href="/contest-prep-coaching/">Contest Prep</a><a href="https://thehormonehealthnetwork.com/" target="_blank" rel="noopener">Hormone Health</a><a href="/guides/">Guides</a><a href="/articles/">Articles</a><a href="/groups/">Groups</a></nav><div class="bar"><i id="barfill"></i></div></header>
+<section class="home-hero">
+<picture>
+<source type="image/webp" srcset="/images/joe-pro-card-640.webp 640w, /images/joe-pro-card-1000.webp 1000w, /images/joe-pro-card.webp 1236w" sizes="(max-width:699px) 72vw, 240px">
+<img src="/images/joe-pro-card.jpg" srcset="/images/joe-pro-card-640.jpg 640w, /images/joe-pro-card-1000.jpg 1000w, /images/joe-pro-card.jpg 1236w" sizes="(max-width:699px) 72vw, 240px" width="1236" height="1600" alt="IFBB PRO JOE MILLSLAGLE holding his pro card at the 2026 NPC Universe">
+</picture>
+<div class="home-hero-copy">
+<p class="eyebrow">2026 NPC Universe</p>
+<h2>Online contest prep and offseason coaching</h2>
+<p>IFBB PRO JOE MILLSLAGLE. Pro card won at the 2026 Universe. <a href="/contest-prep-coaching/">See contest prep coaching</a>.</p>
+</div>
+</section>
 <main id="main"><noscript>This form needs JavaScript. Please open it in your phone's browser.</noscript></main>
 <section class="home-about" aria-labelledby="home-about-h">
 <h2 id="home-about-h">Online contest prep and offseason coaching with IFBB PRO JOE MILLSLAGLE</h2>

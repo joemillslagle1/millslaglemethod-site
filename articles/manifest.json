@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "How Do I Start Working Out If I'm Out of Shape?",
+      "slug": "how-do-i-start-working-out-if-im-out-of-shape",
+      "date": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "summary": "Start smaller than you think. Walk most days, lift 2 to 3 full-body days, learn 4 basic moves, and end most sets with 2 or 3 reps left.",
+      "description": "How do I start working out if I'm out of shape? Start smaller than you think. A simple first week: walk most days, lift 2 to 3 full-body days, learn 4 basic moves, and end most sets with 2 or 3 reps left. Machines are a great place to start.",
+      "image": "/articles/images/how-do-i-start-working-out-if-im-out-of-shape.png",
+      "image_alt": "Graphic that reads: out of shape? Start here: your first week. Walk 20-30 min most days, lift 2-3 days full body, learn 4 basic moves, protein at every meal.",
+      "body_file": "tools/bodies/how-do-i-start-working-out-if-im-out-of-shape.html"
+    },
+    {
       "title": "How Do I Get My First Pull-Up?",
       "slug": "how-do-i-get-my-first-pull-up",
       "date": "2026-12-11",

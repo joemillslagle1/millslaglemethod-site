@@ -183,7 +183,7 @@ nav.bottom .in{display:flex;gap:10px;width:100%;max-width:640px;margin:0 auto}
 }
 .guide-top .page-img-hero .page-label{flex:0 0 auto}
 
-/* Tighter nav so five links, including Hormone Health, stay on one line on a phone */
+/* Tighter nav so five links stay on one line on a phone */
 .site-nav{gap:0}
 .site-nav a{padding:8px 8px 10px;letter-spacing:.10em;white-space:nowrap}
 @media (max-width:480px){
@@ -236,3 +236,25 @@ article.story li::marker{color:var(--acc)}
   .article-page h1{font-size:40px}
   article.story h2{font-size:24px}
 }
+
+/* Library template, tables, coaching page (added 2026-12-12) */
+.data-table{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:15px;line-height:1.4}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.data-table th,.data-table td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid #1c2a44}
+.data-table th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#9aa6b8}
+.data-table td:first-child{font-weight:700;color:#fff}
+.author-box,.takeaways,.coach-box{background:rgba(255,255,255,.035);border:1px solid #1c2a44;border-radius:16px;padding:14px 16px;margin:18px 0}
+.author-box .ab-name{font-weight:800;letter-spacing:.06em;margin:0 0 6px}
+.author-box p,.coach-box p{margin:6px 0;font-size:15px}
+.author-box .ab-date{color:#9aa6b8;font-size:13.5px}
+.takeaways h2{margin-top:0!important}
+.coach-box{border-left:3px solid #22c3ee}
+.coach-box .cb-label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#9aa6b8;margin:0 0 4px}
+.faq h3{font-size:17px;margin:18px 0 4px}
+.refs ol{font-size:14px}
+.refs a{word-break:break-all}
+.cp-hero .btn,.cp-cta .btn{display:inline-flex;margin-top:8px}
+.checklist{list-style:none;padding-left:0}
+.checklist li{padding-left:26px;position:relative}
+.checklist li:before{content:"\2713";position:absolute;left:2px;color:#22c3ee;font-weight:800}
+.fine{color:#9aa6b8;font-size:13.5px}

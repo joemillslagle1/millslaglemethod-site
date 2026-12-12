@@ -34,7 +34,7 @@ from pathlib import Path
 
 SITE_ORIGIN = "https://millslaglemethod.com"
 AUTHOR_NAME = "Joe Millslagle"
-AUTHOR_BYLINE = "Coach Joe Millslagle, IFBB Pro, Men's Physique"
+AUTHOR_BYLINE = "IFBB PRO JOE MILLSLAGLE"
 PUBLISHER = "The Millslagle Method"
 DEFAULT_OG = "/og.png"
 DISCLAIMER = (
@@ -48,16 +48,16 @@ CTA_BODY = (
     "Pick the one in your city and get daily training and nutrition tips like this one."
 )
 
-NAV_PAGES = ("Apply", "Guides", "Articles", "Groups")
-NAV_HREFS = {"Apply": "/", "Guides": "/guides/", "Articles": "/articles/", "Groups": "/groups/"}
-# Last item in the menu. External, so it is not a current-page candidate.
-HORMONE_HEALTH_HREF = "https://thehormonehealthnetwork.com/"
-HORMONE_HEALTH_LINK = (
-    f'<a href="{HORMONE_HEALTH_HREF}" target="_blank" rel="noopener">Hormone Health</a>'
-)
+NAV_PAGES = ("Apply", "Contest Prep", "Guides", "Articles", "Groups")
+NAV_HREFS = {"Apply": "/", "Contest Prep": "/contest-prep-coaching/", "Guides": "/guides/", "Articles": "/articles/", "Groups": "/groups/"}
+# Person and Organization ids shared by every page's schema
+PERSON_ID = "https://millslaglemethod.com/#joe"
+ORG_ID = "https://millslaglemethod.com/#org"
+COACHING_LINK = '<a href="/contest-prep-coaching/">Contest Prep</a>'
 
 STATIC_SITEMAP = [
     ("/", "1.0", "weekly"),
+    ("/contest-prep-coaching/", "0.9", "monthly"),
     ("/guides/", "0.8", "weekly"),
     ("/guides/train-anywhere/", "0.7", "weekly"),
     ("/guides/simple-strength-starter/", "0.7", "weekly"),
@@ -116,7 +116,6 @@ def nav_html(current: str) -> str:
         href = NAV_HREFS[name]
         cur = ' aria-current="page"' if name == current else ""
         links.append(f'<a href="{href}"{cur}>{name}</a>')
-    links.append(HORMONE_HEALTH_LINK)
     return (
         '  <nav class="site-nav" aria-label="Site">\n    '
         + "\n    ".join(links)
@@ -173,8 +172,11 @@ def og_and_jsonld(article: dict, origin: str) -> str:
         "dateModified": article.get("dateModified", published),
         "author": {
             "@type": "Person",
+            "@id": PERSON_ID,
             "name": AUTHOR_NAME,
-            "jobTitle": "IFBB Pro, Men's Physique",
+            "alternateName": AUTHOR_BYLINE,
+            "url": f"{origin}/contest-prep-coaching/",
+            "sameAs": ["https://www.instagram.com/joe.millslagle/"],
         },
         "publisher": {
             "@type": "Organization",
@@ -252,7 +254,7 @@ def render_index(articles: list[dict], origin: str) -> str:
     body = f"""<main class="page">
   <p class="eyebrow">SWFL Strength &amp; Recovery</p>
   <h1>Training and nutrition <em>articles</em></h1>
-  <p class="lead">Short, practical articles from the daily posts in the local groups. Written by Coach Joe Millslagle, IFBB Pro, Men's Physique.</p>
+  <p class="lead">Short, practical articles from the daily posts in the local groups. Written by IFBB PRO JOE MILLSLAGLE.</p>
   <div class="cards article-cards">
 {chr(10).join(cards)}
   </div>

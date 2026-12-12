@@ -55,6 +55,42 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://millslaglemethod.com/guides/training/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/guides/nutrition-macros/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/guides/supplements/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/guides/recovery-sleep/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/guides/daily-habits/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/guides/divisions/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://millslaglemethod.com/articles/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
@@ -187,8 +223,62 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://millslaglemethod.com/articles/training-volume-how-many-sets/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/articles/training-frequency-hypertrophy/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/articles/how-to-calculate-macros/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/articles/meal-timing-does-it-matter/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/articles/creatine-guide/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/articles/caffeine-and-performance/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/articles/beta-alanine-guide/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/articles/mens-physique-guide/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://millslaglemethod.com/articles/classic-physique-guide/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://millslaglemethod.com/articles/how-do-i-get-my-first-pull-up/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -236,7 +326,7 @@
   </url>
   <url>
     <loc>https://millslaglemethod.com/articles/20-minute-bodyweight-workout-you-can-do-anywhere/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -248,13 +338,13 @@
   </url>
   <url>
     <loc>https://millslaglemethod.com/articles/how-to-warm-up-in-5-minutes/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://millslaglemethod.com/articles/hydration-in-the-florida-heat/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -266,7 +356,7 @@
   </url>
   <url>
     <loc>https://millslaglemethod.com/articles/rest-days-are-part-of-the-plan/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -296,13 +386,13 @@
   </url>
   <url>
     <loc>https://millslaglemethod.com/articles/why-your-gains-happen-while-you-sleep/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://millslaglemethod.com/articles/how-much-protein-do-you-actually-need/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

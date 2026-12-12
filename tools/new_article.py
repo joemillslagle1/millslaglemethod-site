@@ -70,6 +70,12 @@ STATIC_SITEMAP = [
     ("/guides/8-week-cut-meal-plan/", "0.7", "weekly"),
     ("/guides/contest-prep/", "0.8", "monthly"),
     ("/guides/offseason-reverse-dieting/", "0.8", "monthly"),
+    ("/guides/training/", "0.8", "monthly"),
+    ("/guides/nutrition-macros/", "0.8", "monthly"),
+    ("/guides/supplements/", "0.6", "monthly"),
+    ("/guides/recovery-sleep/", "0.8", "monthly"),
+    ("/guides/daily-habits/", "0.8", "monthly"),
+    ("/guides/divisions/", "0.7", "monthly"),
     ("/articles/", "0.8", "daily"),
     ("/groups/", "0.7", "monthly"),
 ]

@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Is Oatmeal Good for Weight Loss?",
+      "slug": "is-oatmeal-good-for-weight-loss",
+      "date": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "summary": "Oatmeal can fit a fat-loss plan. It is cheap, filling and easy to repeat. What matters is how you build the bowl: add protein, top it with fruit, measure your portion, and go easy on the extras.",
+      "description": "Is oatmeal good for weight loss? It can be. Oats are cheap, filling and easy to repeat. Build the bowl with protein, fruit, a measured portion, and light toppings, and what research on oatmeal and fullness shows.",
+      "image": "/articles/images/is-oatmeal-good-for-weight-loss.png",
+      "image_alt": "Graphic that reads: is oatmeal good for fat loss? Add protein to the bowl, top it with fruit, measure your portion, go easy on sugar.",
+      "body_file": "tools/bodies/is-oatmeal-good-for-weight-loss.html"
+    },
+    {
       "title": "How Do I Start Working Out If I'm Out of Shape?",
       "slug": "how-do-i-start-working-out-if-im-out-of-shape",
       "date": "2026-12-12",

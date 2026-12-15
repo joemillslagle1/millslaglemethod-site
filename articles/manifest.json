@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Can You Lose Weight with Cardio Alone?",
+      "slug": "can-you-lose-weight-with-cardio-alone",
+      "date": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "summary": "You can lose weight with cardio alone, but it's the hard way. Cardio works best as a partner to how you eat, alongside protein-centered meals and lifting two or three days a week.",
+      "description": "Can you lose weight with cardio alone? You can, but it's the hard way. Why cardio works best with how you eat, what research comparing exercise-only and combined diet and activity programs found, and simple habits that help.",
+      "image": "/articles/images/can-you-lose-weight-with-cardio-alone.png",
+      "image_alt": "Graphic that reads: can you lose weight with cardio alone? Walk or ride most days, build meals around protein, lift 2-3 days a week, watch liquid calories.",
+      "body_file": "tools/bodies/can-you-lose-weight-with-cardio-alone.html"
+    },
+    {
       "title": "Is Oatmeal Good for Weight Loss?",
       "slug": "is-oatmeal-good-for-weight-loss",
       "date": "2026-12-14",

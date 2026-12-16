@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "How Do You Meal Prep Without Getting Bored of the Same Food?",
+      "slug": "how-to-meal-prep-without-getting-bored",
+      "date": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "summary": "Prep the parts, not the whole meal. Cook two proteins, two carbs and a tray of vegetables, keep a few sauces on hand, and build each meal the day you eat it.",
+      "description": "How do you meal prep without getting bored of the same food? Prep the parts, not the whole meal: cook two proteins, two carbs and a tray of mixed vegetables, keep three or four sauces on hand, and mix them a new way every day.",
+      "image": "/articles/images/how-to-meal-prep-without-getting-bored.png",
+      "image_alt": "Graphic that reads: meal prep without getting bored. Cook 2 proteins, cook 2 carbs, roast a tray of veggies, swap the sauce daily. Prep parts, not meals.",
+      "body_file": "tools/bodies/how-to-meal-prep-without-getting-bored.html"
+    },
+    {
       "title": "Can You Lose Weight with Cardio Alone?",
       "slug": "can-you-lose-weight-with-cardio-alone",
       "date": "2026-12-15",

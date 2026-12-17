@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Tight Hamstrings: Should You Stretch Them or Strengthen Them?",
+      "slug": "should-you-stretch-or-strengthen-tight-hamstrings",
+      "date": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "summary": "Stretching has its place, but tight hamstrings often respond better when they get stronger through a full range of motion. A simple routine with light Romanian deadlifts, bridges, hamstring curls and easy mobility.",
+      "description": "Tight hamstrings: should you stretch them or strengthen them? Stretching has its place, but for many lifters tightness responds better when the hamstrings get stronger through a full range of motion. A simple routine, plus what one study comparing eccentric training and static stretching found.",
+      "image": "/articles/images/should-you-stretch-or-strengthen-tight-hamstrings.png",
+      "image_alt": "Graphic that reads: tight hamstrings? Stretch or strengthen. Romanian deadlifts, glute bridges, hamstring curls, easy mobility after.",
+      "body_file": "tools/bodies/should-you-stretch-or-strengthen-tight-hamstrings.html"
+    },
+    {
       "title": "How Do You Meal Prep Without Getting Bored of the Same Food?",
       "slug": "how-to-meal-prep-without-getting-bored",
       "date": "2026-12-16",

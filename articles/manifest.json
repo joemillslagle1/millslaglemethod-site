@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Should You Bulk or Cut First?",
+      "slug": "should-i-bulk-or-cut-first",
+      "date": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "summary": "The answer depends on where you are starting. Carrying extra body fat? Cut first. Already lean? Lean bulk. New to lifting? Stay near maintenance. Then stick with it 8 to 12 weeks.",
+      "description": "Should you bulk or cut first? It depends on where you are starting: cut if you carry extra body fat, lean bulk if you are already lean, and stay near maintenance if you are new to lifting. What one 2026 review found, plus why to stick with one lane for 8 to 12 weeks.",
+      "image": "/articles/images/should-i-bulk-or-cut-first.png",
+      "image_alt": "Graphic that reads: should you bulk or cut first? Higher body fat? Cut first. Already lean? Lean bulk. New to lifting? Maintain. Stick with it 8-12 weeks. Pick one lane. Give it time to work.",
+      "body_file": "tools/bodies/should-i-bulk-or-cut-first.html"
+    },
+    {
       "title": "Tight Hamstrings: Should You Stretch Them or Strengthen Them?",
       "slug": "should-you-stretch-or-strengthen-tight-hamstrings",
       "date": "2026-12-17",

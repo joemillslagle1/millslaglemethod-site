@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Can You Get a Full-Body Workout with One Kettlebell?",
+      "slug": "can-you-get-a-full-body-workout-with-one-kettlebell",
+      "date": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "summary": "Yes. One moderate kettlebell can cover every basic movement pattern in about 20 minutes. A simple 5-move circuit: goblet squats, swings, single-arm rows, overhead presses and suitcase carries.",
+      "description": "Can you get a full-body workout with one kettlebell? Yes. A simple 5-move circuit of goblet squats, swings, single-arm rows, overhead presses and suitcase carries covers every basic movement pattern in about 20 minutes, plus what one kettlebell study found.",
+      "image": "/articles/images/can-you-get-a-full-body-workout-with-one-kettlebell.png",
+      "image_alt": "Graphic that reads: one kettlebell full-body workout. Goblet squats and swings, single-arm rows, overhead presses, suitcase carries. 3-4 rounds. 20 minutes. Simple strength for busy weeks.",
+      "body_file": "tools/bodies/can-you-get-a-full-body-workout-with-one-kettlebell.html"
+    },
+    {
       "title": "Should You Bulk or Cut First?",
       "slug": "should-i-bulk-or-cut-first",
       "date": "2026-12-18",

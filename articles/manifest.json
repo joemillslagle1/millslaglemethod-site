@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "How Do You Stick to a New Year's Fitness Resolution?",
+      "slug": "how-do-you-stick-to-a-new-years-fitness-resolution",
+      "date": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "summary": "Keep the goal small enough to repeat. Pick one or two goals, put workouts on the calendar, keep sessions short, and if you miss a day, do the next one.",
+      "description": "How do you stick to a New Year's fitness resolution? Keep the goal small enough to repeat. A simple plan for picking goals, scheduling workouts and getting back on track after a missed day, plus what one large study on New Year's resolutions found.",
+      "image": "/articles/images/how-do-you-stick-to-a-new-years-fitness-resolution.png",
+      "image_alt": "Graphic that reads: New Year's resolution? How to make it stick. Pick one or two small goals, put workouts on the calendar, keep sessions short enough, miss a day? Do the next one. A goal you can repeat beats a perfect plan. Small and steady is what lasts past January.",
+      "body_file": "tools/bodies/how-do-you-stick-to-a-new-years-fitness-resolution.html"
+    },
+    {
       "title": "Is It Okay to Take a Break from the Gym Over the Holidays?",
       "slug": "is-it-okay-to-take-a-break-from-the-gym-over-the-holidays",
       "date": "2026-12-21",

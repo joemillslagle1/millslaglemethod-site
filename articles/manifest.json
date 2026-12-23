@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Is It Better to Lift Heavy with Low Reps or Light with High Reps?",
+      "slug": "heavy-weight-low-reps-or-light-weight-high-reps",
+      "date": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "summary": "Both can build muscle if you push your working sets close to fatigue with good form. Heavier sets build top-end strength more directly, moderate reps suit most people, and lighter high-rep sets are easier on the joints.",
+      "description": "Is it better to lift heavy with low reps or light with high reps? Both can build muscle as long as you push close to fatigue with good form. What each rep range does best, how to mix them, and what one meta-analysis comparing low and high loads found.",
+      "image": "/articles/images/heavy-weight-low-reps-or-light-weight-high-reps.png",
+      "image_alt": "Graphic that reads: heavy low reps or light high reps? 4-6 reps: top-end strength. 8-12 reps: all-around sweet spot. 12-20 reps: easier on joints. Push close to fatigue. Both build muscle. A mix of both works for most lifters.",
+      "body_file": "tools/bodies/heavy-weight-low-reps-or-light-weight-high-reps.html"
+    },
+    {
       "title": "How Do You Stick to a New Year's Fitness Resolution?",
       "slug": "how-do-you-stick-to-a-new-years-fitness-resolution",
       "date": "2026-12-22",

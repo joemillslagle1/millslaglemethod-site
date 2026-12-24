@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "How Do You Stay Consistent at the Gym When Work Leaves You Exhausted?",
+      "slug": "how-to-stay-consistent-at-the-gym-when-exhausted-from-work",
+      "date": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "summary": "On low-energy days, shrink the session to 20 to 30 minutes, train before work or at lunch if evenings are wiped out, pack your bag the night before, and use a ten-minute rule.",
+      "description": "How do you stay consistent at the gym when work leaves you exhausted? Shrink the session on tired days, train earlier, pack your bag the night before, and use a ten-minute rule, plus what one review of physical activity habit formation found.",
+      "image": "/articles/images/how-to-stay-consistent-at-the-gym-when-exhausted-from-work.png",
+      "image_alt": "Graphic that reads: exhausted after work? How to stay consistent. Shrink it to 20-30 minutes. Train before work or at lunch. Pack your bag the night before. Use the 10-minute warm-up rule. You do not need a perfect day to train. Short sessions keep the habit alive. SWFL Strength & Recovery.",
+      "body_file": "tools/bodies/how-to-stay-consistent-at-the-gym-when-exhausted-from-work.html"
+    },
+    {
       "title": "Is It Better to Lift Heavy with Low Reps or Light with High Reps?",
       "slug": "heavy-weight-low-reps-or-light-weight-high-reps",
       "date": "2026-12-23",

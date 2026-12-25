@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "How Much Exercise Does It Take to Keep the Muscle You Have Built?",
+      "slug": "how-much-exercise-to-keep-muscle",
+      "date": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "summary": "Maintaining muscle and strength takes less work than building it. A couple of focused full-body sessions, working weights kept up, big compound lifts, and steady protein can hold your ground in busy weeks.",
+      "description": "How much exercise does it take to keep the muscle you have built? Drop weekly volume, keep working weights up, stick to the basics, and keep protein steady, plus what one review of the exercise needed to maintain strength found.",
+      "image": "/articles/images/how-much-exercise-to-keep-muscle.png",
+      "image_alt": "Graphic that reads: How much work does it take to keep your muscle? 1. 2 focused sessions a week. 2. Keep your working weights up. 3. Stick to big compound lifts. 4. Keep daily protein steady. Maintaining takes less work than building. Scale down in busy weeks instead of quitting. SWFL Strength & Recovery.",
+      "body_file": "tools/bodies/how-much-exercise-to-keep-muscle.html"
+    },
+    {
       "title": "How Do You Stay Consistent at the Gym When Work Leaves You Exhausted?",
       "slug": "how-to-stay-consistent-at-the-gym-when-exhausted-from-work",
       "date": "2026-12-24",

@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "How Do You Safely Test Your One-Rep Max?",
+      "slug": "how-do-you-safely-test-your-one-rep-max",
+      "date": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "summary": "Warm up in gradual steps, use a spotter or safety bars, rest 3 to 5 minutes between heavy attempts, and stop at a clean single. A solid set of 3 to 5 reps can estimate your max with less joint stress.",
+      "description": "How do you safely test your one-rep max? Warm up in gradual steps, use a spotter or safety bars, rest between heavy attempts, and stop at a clean single, plus what one study found about estimating a one-rep max from multiple-repetition testing.",
+      "image": "/articles/images/how-do-you-safely-test-your-one-rep-max.png",
+      "image_alt": "Graphic that reads: How to safely test your one-rep max. 1. Warm up in gradual steps. 2. Use a spotter or safeties. 3. Stop at a clean single. 4. Or estimate from 3 to 5 reps. A good test leaves you healthy for next week. Skip the ego lifts and trust your form. SWFL Strength & Recovery.",
+      "body_file": "tools/bodies/how-do-you-safely-test-your-one-rep-max.html"
+    },
+    {
       "title": "How Much Exercise Does It Take to Keep the Muscle You Have Built?",
       "slug": "how-much-exercise-to-keep-muscle",
       "date": "2026-12-25",

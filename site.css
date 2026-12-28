@@ -109,7 +109,7 @@ a.group{
   padding:16px 16px;text-decoration:none;color:inherit;
 }
 a.group:active{transform:scale(.985)}
-.group h3{font-size:16px;font-weight:700;margin:0 0 2px;letter-spacing:.01em}
+.group h2{font-size:16px;font-weight:700;margin:0 0 2px;letter-spacing:.01em}
 .group p{margin:0;color:var(--mut);font-size:13px}
 .group .go{color:var(--acc2);font-weight:800;font-size:20px;line-height:1;padding-left:6px}
 

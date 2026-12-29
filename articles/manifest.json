@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Did I Ruin My Progress by Overeating Over Christmas?",
+      "slug": "did-holiday-eating-ruin-my-progress",
+      "date": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "summary": "No. A few days of bigger meals, desserts, and drinks will not undo months of training. Most of the scale jump is extra food, salt, and water. Go back to normal meals, protein, water, a walk, and your next training day.",
+      "description": "Did I ruin my progress by overeating over Christmas? No. Why the scale can jump after holiday eating, why trying to make up for it backfires, and a simple reset: normal meals, protein, water, a walk, and your next training day.",
+      "image": "/articles/images/did-holiday-eating-ruin-my-progress.png",
+      "image_alt": "Graphic that reads: Ate too much over the holidays? 1. Skip the detox or starving. 2. Back to normal meals. 3. Protein, water and a walk. 4. Next training day as usual. A few big meals do not erase months of work. Your next normal day is the reset. SWFL Strength & Recovery.",
+      "body_file": "tools/bodies/did-holiday-eating-ruin-my-progress.html"
+    },
+    {
       "title": "How Do You Get Visible Abs Without Starving Yourself?",
       "slug": "how-do-you-get-visible-abs-without-starving",
       "date": "2026-12-28",

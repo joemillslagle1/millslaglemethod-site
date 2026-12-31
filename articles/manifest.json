@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "How Do I Improve My Grip Strength?",
+      "slug": "how-do-i-improve-my-grip-strength",
+      "date": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "summary": "Grip is easy to overlook until it gives out on rows or deadlifts. Build it with farmer carries, dead hangs, a held last rep, and straps saved for your heaviest sets, 2 to 3 times a week.",
+      "description": "How do I improve my grip strength? Simple ways to build grip without special gear: farmer carries, dead hangs, squeezing the last rep, saving straps for heavy sets, training grip 2 to 3 times a week, and an easy farmer carry check-in.",
+      "image": "/articles/images/how-do-i-improve-my-grip-strength.png",
+      "image_alt": "Graphic that reads: How to build a stronger grip. 1. Farmer carries. 2. Dead hangs from a bar. 3. Squeeze the last rep. 4. Save straps for heavy sets. No special gear needed. Train it 2 to 3 times a week. SWFL Strength & Recovery.",
+      "body_file": "tools/bodies/how-do-i-improve-my-grip-strength.html"
+    },
+    {
       "title": "What Are Good Strength Standards for the Average Person?",
       "slug": "what-are-good-strength-standards-for-the-average-person",
       "date": "2026-12-30",

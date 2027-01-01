@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "What Happens If You Do Push-Ups Every Day for a Month?",
+      "slug": "what-happens-if-you-do-push-ups-every-day-for-a-month",
+      "date": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "summary": "A month of daily push-ups gets you better at push-ups, builds endurance in your chest, shoulders, and triceps, and builds a daily habit. How to do it the smart way, plus a day 1 and day 30 check-in.",
+      "description": "What happens if you do push-ups every day for a month? You get better at push-ups, build pushing endurance, and build a daily habit. How to do a 30-day push-up challenge the smart way, from starting on a counter to balancing it with rows.",
+      "image": "/articles/images/what-happens-if-you-do-push-ups-every-day-for-a-month.png",
+      "image_alt": "Graphic that reads: 30 push-ups every day for a month? 1. Start on a counter if needed. 2. Spread reps through the day. 3. Stop 2 reps before failure. 4. Balance it with rows. Builds endurance and a habit. Test your max on day 1 and day 30. SWFL Strength & Recovery.",
+      "body_file": "tools/bodies/what-happens-if-you-do-push-ups-every-day-for-a-month.html"
+    },
+    {
       "title": "How Do I Improve My Grip Strength?",
       "slug": "how-do-i-improve-my-grip-strength",
       "date": "2026-12-31",

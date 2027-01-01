@@ -75,6 +75,76 @@
       "slug": "creamy-rice-cereal",
       "name": "Creamy Rice Cereal",
       "show_date": "2026-12-31"
+    },
+    {
+      "slug": "multirx",
+      "name": "MultiRX",
+      "show_date": "2027-01-04"
+    },
+    {
+      "slug": "enzymes",
+      "name": "Enzymes",
+      "show_date": "2027-01-06"
+    },
+    {
+      "slug": "pre-probiotics",
+      "name": "Pre & Probiotics",
+      "show_date": "2027-01-08"
+    },
+    {
+      "slug": "prostate",
+      "name": "Prostate",
+      "show_date": "2027-01-10"
+    },
+    {
+      "slug": "creatine-monohydrate",
+      "name": "Creatine Monohydrate",
+      "show_date": "2027-01-12"
+    },
+    {
+      "slug": "flavored-creatine-monohydrate",
+      "name": "Flavored Creatine Monohydrate",
+      "show_date": "2027-01-14"
+    },
+    {
+      "slug": "wheyphorm",
+      "name": "WheyPhorm",
+      "show_date": "2027-01-16"
+    },
+    {
+      "slug": "isophorm",
+      "name": "IsoPhorm",
+      "show_date": "2027-01-18"
+    },
+    {
+      "slug": "venom-essential",
+      "name": "Venom Essential",
+      "show_date": "2027-01-20"
+    },
+    {
+      "slug": "mr-veinz",
+      "name": "Mr. Veinz",
+      "show_date": "2027-01-22"
+    },
+    {
+      "slug": "venom",
+      "name": "Venom",
+      "show_date": "2027-01-24"
+    },
+    {
+      "slug": "atp-force",
+      "name": "ATP Force",
+      "show_date": "2027-01-26"
+    },
+    {
+      "slug": "juicy-pump",
+      "name": "Juicy Pump",
+      "show_date": "2027-01-28"
+    },
+    {
+      "slug": "l-carnitine-3000",
+      "name": "L-Carnitine 3000",
+      "show_date": "2027-01-30"
     }
   ]
 }

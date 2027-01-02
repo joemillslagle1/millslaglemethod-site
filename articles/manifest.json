@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "title": "Is Pilates or Weightlifting Better for Building Muscle?",
+      "slug": "is-pilates-or-weightlifting-better-for-building-muscle",
+      "date": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "summary": "Both are good, but they do different jobs. Weightlifting is the more direct way to build muscle, and Pilates is great for core, control, posture, and mobility. How to fit both into one week.",
+      "description": "Is Pilates or weightlifting better for building muscle? Both are good, but they do different jobs. Why lifting is the more direct way to build muscle, how to train if muscle is your goal, and how to keep Pilates as an add-on.",
+      "image": "/articles/images/is-pilates-or-weightlifting-better-for-building-muscle.png",
+      "image_alt": "Graphic that reads: Pilates or weightlifting? 1. Pilates: core, control, mobility. 2. Lifting: muscle and strength. 3. Add weight or reps over time. 4. You can do both in one week. Both are good. They do different jobs. Pick the one you will keep doing. SWFL Strength & Recovery.",
+      "body_file": "tools/bodies/is-pilates-or-weightlifting-better-for-building-muscle.html"
+    },
+    {
       "title": "What Happens If You Do Push-Ups Every Day for a Month?",
       "slug": "what-happens-if-you-do-push-ups-every-day-for-a-month",
       "date": "2027-01-01",
